@@ -52,3 +52,5 @@ npm start
 - WebSocket provider (QuickNode recommended)
 
 tx: https://bscscan.com/tx/0xf1b051195154f2e8aef017a367f1cee6332323fbec9f5f465381aaf505514fdf
+
+Developer: [@Manokil](https://t.me/Rust0x_726)
