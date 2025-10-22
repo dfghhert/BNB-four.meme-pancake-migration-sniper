@@ -51,4 +51,4 @@ npm start
 - BSC wallet with BNB balance
 - WebSocket provider (QuickNode recommended)
 
-tx: https://bscscan.com/token/0x7b4246F137B1F324C1c8A15b40B7654a74ca4444
+tx: https://bscscan.com/tx/0xf1b051195154f2e8aef017a367f1cee6332323fbec9f5f465381aaf505514fdf
